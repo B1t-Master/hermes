@@ -41,7 +41,7 @@ beautifulsoup4==4.12.3
 httpx==0.28.1
 # Chrome TLS impersonation: kenya-airways.com (Cloudflare) 403s plain httpx
 curl_cffi==0.16.3
-lxml_html_clean==0.2.0
+lxml_html_clean==0.4.7
 
 # --- Observability / eval ---
 # langsmith unpinned: langchain-core 0.3.x requires langsmith<0.3, so let the
