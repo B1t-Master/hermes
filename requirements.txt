@@ -27,7 +27,7 @@ langchain-core==0.3.29
 mcp>=1.0,<3
 
 # --- ML / embeddings / sentiment (self-hosted, CPU) ---
-sentence-transformers==3.3.1
+sentence-transformers==5.6.0
 # CPU-only wheels from the PyPI-mirrored pytorch index (avoids CUDA deps)
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.14.1+cpu
