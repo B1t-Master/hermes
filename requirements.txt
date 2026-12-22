@@ -46,7 +46,7 @@ lxml_html_clean==0.2.0
 # --- Observability / eval ---
 # langsmith unpinned: langchain-core 0.3.x requires langsmith<0.3, so let the
 # resolver pick a compatible version instead of hard-conflicting like 0.3.4 did
-ragas==0.2.12
+ragas==0.4.4rc1
 
 # --- Email delivery (Resend) ---
 resend==2.49.1
