@@ -20,7 +20,7 @@ openai==1.59.7
 groq==0.14.0
 
 # --- Agent orchestration ---
-langgraph==0.2.60
+langgraph==1.0.10rc1
 langchain-core==0.3.29
 
 # --- MCP (mock flight-delay server: server + client session) ---
